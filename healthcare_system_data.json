@@ -1,0 +1,340 @@
+{
+  "hospitals": [
+    {
+      "id": 1,
+      "name": "City General Hospital",
+      "location": "Downtown Medical District",
+      "phone": "+463281626556",
+      "email": "citygeneral@medic.com",
+      "emergency_contact": "+463281626557",
+      "specialties": [
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics"
+      ],
+      "services": [
+        {
+          "name": "Emergency Care",
+          "status": "Available 24/7",
+          "description": "Round-the-clock emergency medical services"
+        },
+        {
+          "name": "ICU",
+          "status": "Available",
+          "description": "Intensive Care Unit with 20 beds"
+        },
+        {
+          "name": "Surgery",
+          "status": "Available",
+          "description": "Advanced surgical facilities"
+        },
+        {
+          "name": "Radiology",
+          "status": "Available",
+          "description": "X-Ray, MRI, CT Scan services"
+        }
+      ],
+      "rating": 4.5,
+      "image": "city-general.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Medic Heart Institute",
+      "location": "North Medical Park",
+      "phone": "+463281626558",
+      "email": "heartinstitute@medic.com",
+      "emergency_contact": "+463281626559",
+      "specialties": [
+        "Cardiology",
+        "Cardiac Surgery",
+        "Vascular Medicine"
+      ],
+      "services": [
+        {
+          "name": "Heart Surgery",
+          "status": "Available",
+          "description": "Advanced cardiac surgical procedures"
+        },
+        {
+          "name": "Cardiac Catheterization",
+          "status": "Available",
+          "description": "Diagnostic and interventional procedures"
+        },
+        {
+          "name": "Cardiac Rehabilitation",
+          "status": "Available",
+          "description": "Post-surgery recovery programs"
+        },
+        {
+          "name": "Emergency Cardiac Care",
+          "status": "Available 24/7",
+          "description": "24/7 heart emergency services"
+        }
+      ],
+      "rating": 4.8,
+      "image": "heart-institute.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Children's Care Hospital",
+      "location": "East Health Complex",
+      "phone": "+463281626560",
+      "email": "childcare@medic.com",
+      "emergency_contact": "+463281626561",
+      "specialties": [
+        "Pediatrics",
+        "Neonatology",
+        "Child Psychology",
+        "Pediatric Surgery"
+      ],
+      "services": [
+        {
+          "name": "Pediatric Emergency",
+          "status": "Available 24/7",
+          "description": "Emergency care for children"
+        },
+        {
+          "name": "NICU",
+          "status": "Available",
+          "description": "Neonatal Intensive Care Unit"
+        },
+        {
+          "name": "Vaccination Center",
+          "status": "Available",
+          "description": "Complete immunization services"
+        },
+        {
+          "name": "Child Development",
+          "status": "Available",
+          "description": "Growth monitoring and counseling"
+        }
+      ],
+      "rating": 4.7,
+      "image": "childrens-care.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Spine & Orthopedic Center",
+      "location": "West Medical Zone",
+      "phone": "+463281626562",
+      "email": "orthocenter@medic.com",
+      "emergency_contact": "+463281626563",
+      "specialties": [
+        "Orthopedics",
+        "Spine Surgery",
+        "Sports Medicine",
+        "Physiotherapy"
+      ],
+      "services": [
+        {
+          "name": "Joint Replacement",
+          "status": "Available",
+          "description": "Hip and knee replacement surgeries"
+        },
+        {
+          "name": "Spine Surgery",
+          "status": "Available",
+          "description": "Advanced spinal procedures"
+        },
+        {
+          "name": "Sports Injury Clinic",
+          "status": "Available",
+          "description": "Treatment for sports-related injuries"
+        },
+        {
+          "name": "Physiotherapy",
+          "status": "Available",
+          "description": "Rehabilitation and recovery services"
+        }
+      ],
+      "rating": 4.6,
+      "image": "ortho-center.jpg"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Sarah Mitchell",
+      "specialty": "Cardiology",
+      "hospital_id": 1,
+      "qualification": "MD, DM Cardiology",
+      "experience": 15,
+      "rating": 4.8,
+      "consultation_fee": 500,
+      "image": "dr-sarah.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Dr. James Rodriguez",
+      "specialty": "Neurology",
+      "hospital_id": 1,
+      "qualification": "MD, DM Neurology",
+      "experience": 12,
+      "rating": 4.7,
+      "consultation_fee": 600,
+      "image": "dr-james.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Emily Chen",
+      "specialty": "Pediatrics",
+      "hospital_id": 1,
+      "qualification": "MD, DCH",
+      "experience": 10,
+      "rating": 4.9,
+      "consultation_fee": 400,
+      "image": "dr-emily.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Dr. Michael Brown",
+      "specialty": "Orthopedics",
+      "hospital_id": 1,
+      "qualification": "MS Orthopedics",
+      "experience": 18,
+      "rating": 4.6,
+      "consultation_fee": 550,
+      "image": "dr-michael.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Robert Williams",
+      "specialty": "Cardiac Surgery",
+      "hospital_id": 2,
+      "qualification": "MCh Cardiac Surgery",
+      "experience": 20,
+      "rating": 4.9,
+      "consultation_fee": 800,
+      "image": "dr-robert.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Dr. Lisa Anderson",
+      "specialty": "Cardiology",
+      "hospital_id": 2,
+      "qualification": "MD, DM Cardiology",
+      "experience": 14,
+      "rating": 4.8,
+      "consultation_fee": 700,
+      "image": "dr-lisa.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Dr. David Thompson",
+      "specialty": "Vascular Medicine",
+      "hospital_id": 2,
+      "qualification": "MD, DM Vascular Medicine",
+      "experience": 11,
+      "rating": 4.7,
+      "consultation_fee": 650,
+      "image": "dr-david.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Dr. Maria Garcia",
+      "specialty": "Pediatrics",
+      "hospital_id": 3,
+      "qualification": "MD, DCH",
+      "experience": 13,
+      "rating": 4.9,
+      "consultation_fee": 450,
+      "image": "dr-maria.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Dr. John Martinez",
+      "specialty": "Neonatology",
+      "hospital_id": 3,
+      "qualification": "MD, DM Neonatology",
+      "experience": 16,
+      "rating": 4.8,
+      "consultation_fee": 700,
+      "image": "dr-john.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Dr. Amanda Lee",
+      "specialty": "Child Psychology",
+      "hospital_id": 3,
+      "qualification": "MD, DNB Psychiatry",
+      "experience": 9,
+      "rating": 4.7,
+      "consultation_fee": 500,
+      "image": "dr-amanda.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Dr. Christopher Davis",
+      "specialty": "Spine Surgery",
+      "hospital_id": 4,
+      "qualification": "MS, MCh Spine Surgery",
+      "experience": 17,
+      "rating": 4.8,
+      "consultation_fee": 750,
+      "image": "dr-christopher.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Dr. Jennifer Wilson",
+      "specialty": "Orthopedics",
+      "hospital_id": 4,
+      "qualification": "MS Orthopedics",
+      "experience": 12,
+      "rating": 4.7,
+      "consultation_fee": 600,
+      "image": "dr-jennifer.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Dr. Kevin Moore",
+      "specialty": "Sports Medicine",
+      "hospital_id": 4,
+      "qualification": "MD Sports Medicine",
+      "experience": 10,
+      "rating": 4.6,
+      "consultation_fee": 550,
+      "image": "dr-kevin.jpg"
+    }
+  ],
+  "time_slots": [
+    "09:00 AM",
+    "09:30 AM",
+    "10:00 AM",
+    "10:30 AM",
+    "11:00 AM",
+    "11:30 AM",
+    "02:00 PM",
+    "02:30 PM",
+    "03:00 PM",
+    "03:30 PM",
+    "04:00 PM",
+    "04:30 PM",
+    "05:00 PM",
+    "05:30 PM"
+  ],
+  "admin_features": [
+    "Manage Hospital Profile",
+    "Add/Edit/Remove Doctors",
+    "Manage Services & Specialties",
+    "View All Appointments",
+    "Appointment Analytics",
+    "Patient Database Access",
+    "Revenue Reports",
+    "Doctor Schedules Management",
+    "Emergency Service Updates",
+    "User Feedback Management"
+  ],
+  "user_features": [
+    "Browse All Hospitals",
+    "Search by Specialty/Location",
+    "View Hospital Details",
+    "View Doctor Profiles",
+    "Book Appointments",
+    "Reschedule/Cancel Appointments",
+    "View Appointment History",
+    "Receive Email/SMS Notifications",
+    "Rate Doctors & Hospitals",
+    "Emergency Contact Access"
+  ]
+}
